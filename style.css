@@ -1,0 +1,57 @@
+body{
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+h1{
+    margin-bottom: 30px;
+}
+
+#games{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+}
+
+#games div{
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+#games div:hover{
+    transform: scale(1.05);
+    background: #334155;
+}
+
+#games img{
+    width: 100%;
+    border-radius: 8px;
+}
+
+#games h3{
+    margin: 10px 0;
+}
+
+#games p{
+    color: #94a3b8;
+}
+
+#games a{
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #22c55e;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+#games a:hover{
+    background: #16a34a;
+}
